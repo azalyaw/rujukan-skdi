@@ -1,0 +1,21 @@
+# Pengaturan situs. Ubah nilai di sebelah kanan titik dua.
+
+nama: Rujukan SKDI
+slogan: Penyakit SKDI dan pedoman klinis terbaru untuk sejawat
+deskripsi: Level kompetensi penyakit di SKDI 2012, SNPPDI 2019, dan SKDI 2026, disertai ringkasan tata laksana dari pedoman klinis terbaru.
+
+# Nama Anda, tampil di bagian bawah setiap halaman.
+pemilik: Aldira Azalya Widada
+
+# Isi setelah Anda punya domain, tanpa https://. Contoh: rujukanskdi.com
+domain: ""
+
+# Biarkan kosong jika memakai domain sendiri.
+# Jika sementara memakai alamat GitHub (namauser.github.io/nama-repo), isi: /nama-repo
+base_path: /rujukan-skdi
+
+# Email untuk menerima koreksi dari sejawat (opsional).
+email_koreksi: "aldiraazalyawidada@gmail.com"
+
+# Versi yang dipakai untuk filter level di beranda: "2012", "2019", atau "2026".
+versi_default: "2026"
